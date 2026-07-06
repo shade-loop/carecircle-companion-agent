@@ -1,0 +1,693 @@
+{
+  "patients": {
+    "eleanor": {
+      "last_assessment_date": null,
+      "past_actions_taken": [
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T19:48:58.248Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T19:54:20.735Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T19:54:35.865Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T19:57:16.189Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T19:57:53.896Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T19:58:07.865Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T20:02:01.931Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T20:06:07.274Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T20:06:14.677Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T20:06:30.207Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 256,
+              "threshold": 250,
+              "date": "Day 19"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 19"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 19"
+            }
+          ],
+          "timestamp": "2026-07-04T20:06:30.507Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 258,
+              "threshold": 250,
+              "date": "Day 20"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 40,
+              "threshold": 50,
+              "date": "Day 20"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 20"
+            }
+          ],
+          "timestamp": "2026-07-04T20:06:30.910Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 260,
+              "threshold": 250,
+              "date": "Day 21"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 40,
+              "threshold": 50,
+              "date": "Day 21"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 21"
+            }
+          ],
+          "timestamp": "2026-07-04T20:06:31.216Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T20:06:58.820Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T20:07:07.025Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T20:15:09.237Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T20:15:09.599Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T20:18:22.490Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T20:18:59.785Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T20:19:07.075Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-06T07:07:52.156Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-06T07:08:01.997Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Medication adherence decline, elevated glucose, and caregiver fatigue.",
+          "dataCitations": [
+            {
+              "metric": "blood_glucose",
+              "value": 252,
+              "threshold": 250,
+              "date": "Day 18"
+            },
+            {
+              "metric": "med_adherence",
+              "value": 45,
+              "threshold": 50,
+              "date": "Day 18"
+            },
+            {
+              "metric": "caregiver_fatigue",
+              "value": 9,
+              "threshold": 8,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-06T07:08:55.349Z"
+        }
+      ],
+      "clinical_trends_noted": []
+    },
+    "arthur": {
+      "last_assessment_date": null,
+      "past_actions_taken": [
+        {
+          "type": "ESCALATION",
+          "reason": "Rapid weight gain and breathing difficulties.",
+          "dataCitations": [
+            {
+              "metric": "weight_lbs",
+              "value": 187,
+              "threshold": "+5 lbs / 48h",
+              "date": "Day 18"
+            },
+            {
+              "metric": "shortness_of_breath",
+              "value": true,
+              "threshold": true,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T19:55:18.042Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Rapid weight gain and breathing difficulties.",
+          "dataCitations": [
+            {
+              "metric": "weight_lbs",
+              "value": 187,
+              "threshold": "+5 lbs / 48h",
+              "date": "Day 18"
+            },
+            {
+              "metric": "shortness_of_breath",
+              "value": true,
+              "threshold": true,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T19:55:18.042Z"
+        },
+        {
+          "type": "ESCALATION",
+          "reason": "Rapid weight gain and breathing difficulties.",
+          "dataCitations": [
+            {
+              "metric": "weight_lbs",
+              "value": 187,
+              "threshold": "+5 lbs / 48h",
+              "date": "Day 18"
+            },
+            {
+              "metric": "shortness_of_breath",
+              "value": true,
+              "threshold": true,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T20:00:42.129Z"
+        }
+      ],
+      "clinical_trends_noted": []
+    },
+    "clara": {
+      "last_assessment_date": null,
+      "past_actions_taken": [
+        {
+          "type": "GENTLE_NUDGE",
+          "message": "Caregiver may benefit from taking a short break and prioritizing rest.",
+          "dataCitations": [
+            {
+              "metric": "caregiver_fatigue",
+              "value": 5,
+              "threshold": 5,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T19:55:19.856Z"
+        },
+        {
+          "type": "GENTLE_NUDGE",
+          "message": "Caregiver may benefit from taking a short break and prioritizing rest.",
+          "dataCitations": [
+            {
+              "metric": "caregiver_fatigue",
+              "value": 5,
+              "threshold": 5,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-04T20:00:43.365Z"
+        },
+        {
+          "type": "GENTLE_NUDGE",
+          "message": "Caregiver may benefit from taking a short break and prioritizing rest.",
+          "dataCitations": [
+            {
+              "metric": "caregiver_fatigue",
+              "value": 5,
+              "threshold": 5,
+              "date": "Day 18"
+            }
+          ],
+          "timestamp": "2026-07-06T07:08:31.547Z"
+        }
+      ],
+      "clinical_trends_noted": []
+    }
+  }
+}
